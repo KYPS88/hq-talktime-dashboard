@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-06T10:00:39",
-  "updated_label": "06/12/2026 10:00",
+  "updated_at": "2026-12-06T10:30:34",
+  "updated_label": "06/12/2026 10:30",
   "source": "https://client.yalecom.co.th/custom_menu/extension_summary_outbound",
   "row_count": 2,
   "rows": [
     {
       "extension": "247",
       "name": "บี",
-      "total_calls": 7,
-      "answered": 1,
+      "total_calls": 9,
+      "answered": 3,
       "missed": 6,
-      "talktime": 387,
-      "avg": 387,
+      "talktime": 1660,
+      "avg": 553,
       "_raw": [
         "247",
         "บี",
-        "7",
-        "1",
+        "9",
+        "3",
         "6",
         "0",
-        "0:05:00",
-        "0:06:27",
-        "1",
-        "1",
-        "0"
+        "0:05:18",
+        "0:27:40",
+        "3",
+        "2",
+        "1"
       ],
       "_headers": [
         "หมายเลข",
