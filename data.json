@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-13T05:30:38",
-  "updated_label": "13/12/2026 05:30",
+  "updated_at": "2026-12-13T06:00:44",
+  "updated_label": "13/12/2026 06:00",
   "source": "https://client.yalecom.co.th/custom_menu/extension_summary_outbound",
   "row_count": 1,
   "rows": [
     {
       "extension": "248",
       "name": "น้ำ",
-      "total_calls": 1,
-      "answered": 1,
+      "total_calls": 2,
+      "answered": 2,
       "missed": 0,
-      "talktime": 33,
-      "avg": 33,
+      "talktime": 79,
+      "avg": 39,
       "_raw": [
         "248",
         "น้ำ",
-        "1",
-        "1",
+        "2",
+        "2",
         "0",
         "0",
-        "0:00:27",
-        "0:00:33",
-        "1",
+        "0:00:54",
+        "0:01:19",
+        "2",
         "0",
-        "1"
+        "2"
       ],
       "_headers": [
         "หมายเลข",
