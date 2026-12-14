@@ -1,39 +1,6 @@
 {
   "snapshots": [
     {
-      "ts": "2026-12-12T09:30:33.503569+07:00",
-      "by_ext": {
-        "244": {
-          "talktime": 578,
-          "calls": 9
-        },
-        "231": {
-          "talktime": 234,
-          "calls": 11
-        },
-        "206": {
-          "talktime": 225,
-          "calls": 14
-        },
-        "248": {
-          "talktime": 201,
-          "calls": 6
-        },
-        "230": {
-          "talktime": 181,
-          "calls": 5
-        },
-        "234": {
-          "talktime": 99,
-          "calls": 8
-        },
-        "247": {
-          "talktime": 86,
-          "calls": 8
-        }
-      }
-    },
-    {
       "ts": "2026-12-12T10:00:38.704286+07:00",
       "by_ext": {
         "234": {
@@ -1204,6 +1171,51 @@
         "206": {
           "talktime": 0,
           "calls": 3
+        }
+      }
+    },
+    {
+      "ts": "2026-12-14T09:30:36.773846+07:00",
+      "by_ext": {
+        "231": {
+          "talktime": 975,
+          "calls": 3
+        },
+        "252": {
+          "talktime": 586,
+          "calls": 7
+        },
+        "230": {
+          "talktime": 497,
+          "calls": 10
+        },
+        "206": {
+          "talktime": 475,
+          "calls": 9
+        },
+        "234": {
+          "talktime": 321,
+          "calls": 2
+        },
+        "244": {
+          "talktime": 200,
+          "calls": 6
+        },
+        "247": {
+          "talktime": 110,
+          "calls": 7
+        },
+        "248": {
+          "talktime": 109,
+          "calls": 6
+        },
+        "202": {
+          "talktime": 0,
+          "calls": 2
+        },
+        "204": {
+          "talktime": 0,
+          "calls": 4
         }
       }
     }
