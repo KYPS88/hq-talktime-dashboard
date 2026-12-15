@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T06:30:37",
-  "updated_label": "15/12/2026 06:30",
+  "updated_at": "2026-12-15T07:00:42",
+  "updated_label": "15/12/2026 07:00",
   "source": "https://client.yalecom.co.th/custom_menu/extension_summary_outbound",
   "row_count": 9,
   "rows": [
@@ -295,19 +295,19 @@
     {
       "extension": "202",
       "name": "มล",
-      "total_calls": 35,
+      "total_calls": 36,
       "answered": 17,
-      "missed": 18,
+      "missed": 19,
       "talktime": 1142,
       "avg": 67,
       "_raw": [
         "202",
         "มล",
-        "35",
+        "36",
         "17",
-        "18",
+        "19",
         "0",
-        "0:13:45",
+        "0:14:46",
         "0:19:02",
         "11",
         "7",
