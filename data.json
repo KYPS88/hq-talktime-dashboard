@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T07:00:41",
-  "updated_label": "16/12/2026 07:00",
+  "updated_at": "2026-12-16T07:30:35",
+  "updated_label": "16/12/2026 07:30",
   "source": "https://client.yalecom.co.th/custom_menu/extension_summary_outbound",
   "row_count": 9,
   "rows": [
@@ -151,19 +151,19 @@
     {
       "extension": "231",
       "name": "แพร",
-      "total_calls": 85,
+      "total_calls": 86,
       "answered": 47,
-      "missed": 38,
+      "missed": 39,
       "talktime": 4299,
       "avg": 91,
       "_raw": [
         "231",
         "แพร",
-        "85",
+        "86",
         "47",
-        "38",
+        "39",
         "0",
-        "0:46:15",
+        "0:47:17",
         "1:11:39",
         "23",
         "10",
