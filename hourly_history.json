@@ -1896,6 +1896,47 @@
           "calls": 8
         }
       }
+    },
+    {
+      "ts": "2026-12-19T15:00:46.127066+07:00",
+      "by_ext": {
+        "231": {
+          "talktime": 1574,
+          "calls": 9
+        },
+        "252": {
+          "talktime": 1123,
+          "calls": 8
+        },
+        "234": {
+          "talktime": 1078,
+          "calls": 9
+        },
+        "244": {
+          "talktime": 1051,
+          "calls": 20
+        },
+        "206": {
+          "talktime": 1020,
+          "calls": 16
+        },
+        "230": {
+          "talktime": 646,
+          "calls": 14
+        },
+        "248": {
+          "talktime": 501,
+          "calls": 15
+        },
+        "247": {
+          "talktime": 257,
+          "calls": 22
+        },
+        "202": {
+          "talktime": 0,
+          "calls": 2
+        }
+      }
     }
   ]
 }
