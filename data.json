@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T07:00:46",
-  "updated_label": "23/12/2026 07:00",
+  "updated_at": "2026-12-23T07:30:40",
+  "updated_label": "23/12/2026 07:30",
   "source": "https://client.yalecom.co.th/custom_menu/extension_summary_outbound",
   "row_count": 9,
   "rows": [
@@ -115,22 +115,22 @@
     {
       "extension": "206",
       "name": "นิจ",
-      "total_calls": 74,
-      "answered": 45,
+      "total_calls": 75,
+      "answered": 46,
       "missed": 29,
-      "talktime": 3950,
+      "talktime": 4013,
       "avg": 87,
       "_raw": [
         "206",
         "นิจ",
-        "74",
-        "45",
+        "75",
+        "46",
         "29",
         "0",
-        "0:32:54",
-        "1:05:50",
-        "26",
-        "32",
+        "0:33:00",
+        "1:06:53",
+        "27",
+        "33",
         "13"
       ],
       "_headers": [
