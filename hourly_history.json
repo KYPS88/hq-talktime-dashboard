@@ -2223,6 +2223,43 @@
           "calls": 1
         }
       }
+    },
+    {
+      "ts": "2026-12-24T09:30:39.910740+07:00",
+      "by_ext": {
+        "206": {
+          "talktime": 304,
+          "calls": 5
+        },
+        "231": {
+          "talktime": 106,
+          "calls": 4
+        },
+        "234": {
+          "talktime": 36,
+          "calls": 3
+        },
+        "244": {
+          "talktime": 35,
+          "calls": 11
+        },
+        "230": {
+          "talktime": 27,
+          "calls": 6
+        },
+        "247": {
+          "talktime": 1,
+          "calls": 2
+        },
+        "248": {
+          "talktime": 0,
+          "calls": 1
+        },
+        "252": {
+          "talktime": 0,
+          "calls": 5
+        }
+      }
     }
   ]
 }
