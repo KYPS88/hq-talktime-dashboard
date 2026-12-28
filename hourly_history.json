@@ -1,84 +1,6 @@
 {
   "snapshots": [
     {
-      "ts": "2026-12-25T22:29:50.181230+07:00",
-      "by_ext": {
-        "234": {
-          "talktime": 7638,
-          "calls": 151
-        },
-        "230": {
-          "talktime": 7000,
-          "calls": 95
-        },
-        "248": {
-          "talktime": 6663,
-          "calls": 161
-        },
-        "252": {
-          "talktime": 6636,
-          "calls": 126
-        },
-        "206": {
-          "talktime": 6187,
-          "calls": 147
-        },
-        "244": {
-          "talktime": 5790,
-          "calls": 125
-        },
-        "247": {
-          "talktime": 5492,
-          "calls": 156
-        },
-        "231": {
-          "talktime": 4547,
-          "calls": 116
-        },
-        "202": {
-          "talktime": 1223,
-          "calls": 36
-        }
-      }
-    },
-    {
-      "ts": "2026-12-26T09:30:40.914062+07:00",
-      "by_ext": {
-        "247": {
-          "talktime": 526,
-          "calls": 1
-        },
-        "230": {
-          "talktime": 314,
-          "calls": 5
-        },
-        "252": {
-          "talktime": 289,
-          "calls": 4
-        },
-        "231": {
-          "talktime": 132,
-          "calls": 7
-        },
-        "206": {
-          "talktime": 113,
-          "calls": 5
-        },
-        "234": {
-          "talktime": 89,
-          "calls": 9
-        },
-        "202": {
-          "talktime": 62,
-          "calls": 2
-        },
-        "248": {
-          "talktime": 0,
-          "calls": 3
-        }
-      }
-    },
-    {
       "ts": "2026-12-26T10:00:49.411442+07:00",
       "by_ext": {
         "247": {
@@ -1487,6 +1409,47 @@
         "234": {
           "talktime": 46,
           "calls": 1
+        }
+      }
+    },
+    {
+      "ts": "2026-12-28T09:30:45.636402+07:00",
+      "by_ext": {
+        "247": {
+          "talktime": 1731,
+          "calls": 5
+        },
+        "231": {
+          "talktime": 600,
+          "calls": 4
+        },
+        "234": {
+          "talktime": 538,
+          "calls": 5
+        },
+        "206": {
+          "talktime": 375,
+          "calls": 11
+        },
+        "230": {
+          "talktime": 348,
+          "calls": 5
+        },
+        "244": {
+          "talktime": 309,
+          "calls": 13
+        },
+        "252": {
+          "talktime": 253,
+          "calls": 7
+        },
+        "202": {
+          "talktime": 41,
+          "calls": 3
+        },
+        "248": {
+          "talktime": 39,
+          "calls": 6
         }
       }
     }
